@@ -1,1 +1,11 @@
-<Solution />
+<Solution>
+  <Folder Name="/1-Presentation/">
+    <Project Path="src/Readify.API/Readify.API.csproj" />
+  </Folder>
+  <Folder Name="/2-Application/">
+    <Project Path="src/Readify.Application/Readify.Application.csproj" />
+  </Folder>
+  <Folder Name="/3-Domain/">
+    <Project Path="src/Readify.Domain/Readify.Domain.csproj" />
+  </Folder>
+</Solution>

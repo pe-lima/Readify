@@ -16,7 +16,8 @@ namespace Readify.Domain.Constants
             "Biography",
             "Self-Help",
             "Young Adult",
-            "Children's Literature"
+            "Children's Literature",
+            "Technology"
         );
     }
 }

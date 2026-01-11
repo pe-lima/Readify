@@ -12,7 +12,7 @@ namespace Readify.Domain.Entities
         public int Stock { get; private set; }
 
 
-        public Book(string? title, string? author, string? genre, decimal price, int stock): base()
+        public Book(string? title, string? author, string? genre, decimal price, int stock) : base()
         {
             SetTitle(title);
             SetAuthor(author);
@@ -64,7 +64,7 @@ namespace Readify.Domain.Entities
         }
         private void SetPrice(decimal price)
         {
-            if(price <= 0)
+            if (price <= 0)
             {
                 throw new ArgumentException(ExceptionMessages.INVALID_BOOK_PRICE);
             }
@@ -106,6 +106,8 @@ namespace Readify.Domain.Entities
             {
                 SetStock(stock.Value);
             }
+
+            UpdatedAt = DateTime.UtcNow;
         }
     }
 }
